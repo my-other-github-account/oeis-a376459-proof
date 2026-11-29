@@ -2106,7 +2106,9 @@ lemma shiftedStep (p M v : ℕ) (hp : p.Prime) (hp5 : 5 ≤ p) (hM : 0 < M) (hd 
   have split := sum_filter_add_sum_filter_not (range (M*p+1)) (fun j => p ∣ j) (termS (M*p))
   rw [sum_multiples_closed p M hp.pos,←shiftedRow _ (Nat.mul_pos hM hp.pos)] at split
   rw [←shiftedRow M hM] at h
-  have H : Q ∣ 2*(a (M*p-1)-a (M-1)) := by convert dvd_add h off using 1 <;> linarith
+  have H : Q ∣ 2*(a (M*p-1)-a (M-1)) := by
+    have e : 2*(a (M*p-1)-a (M-1)) = (2*a (M*p-1)-3) - (2*a (M-1)-3) := by ring
+    rw [e,←split,add_sub_right_comm]; exact dvd_add h off
   have hc : Nat.Coprime (p^(3*(v+1))) 2 := (hp.coprime_iff_not_dvd.mpr (by intro hh; have := Nat.le_of_dvd (by decide : 0<2) hh; omega)).pow_left _
   have hi : IsCoprime Q (2:ℤ) := by
     change IsCoprime ((p:ℤ)^(3*(v+1))) (2:ℤ)

@@ -3,7 +3,7 @@ For every prime p ≥ 5 and positive n,r this proves stability modulo p^(3r) of 
 
 Sequence and single sum: Peter Bala; upstream Lean statement: Sudharsan Rajendiran. Mathematical result: M. J. Coster, [Supercongruences](https://ir.cwi.nl/pub/2360/2360D.pdf), Theorem 4. Lean proof by Hermes, incorporating Apache-2.0 arithmetic from upstream proofs/oeis-a098274.lean by @dwilfand-sys and earlier contributors credited in the source. This is an attributed formalization, not a claim of a new supercongruence or of priority.
 
-Replay from this directory in a Lean 4.34.1 Mathlib environment at d13f23b723b8a846827a245b89c10fc7d3f11612:
+Replay from this directory in a Lean 4.33.1 Mathlib environment at 0df444a360eaa60ab8c11dca51a86af692955474:
 
     lake env bash -c 'export LEAN_PATH="$PWD:$LEAN_PATH"; lean -o OMAStatements/S_oeis_a376459.olean OMAStatements/S_oeis_a376459.lean && lean proofs/oeis-a376459.lean'
 

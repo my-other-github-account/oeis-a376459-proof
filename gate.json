@@ -1,0 +1,31 @@
+{
+  "accepted": true,
+  "verdict": {
+    "file": "proofs/oeis-a376459.lean",
+    "type": "proof",
+    "problem": "oeis-a376459",
+    "ok": true,
+    "kind": "open",
+    "polarity": "proof",
+    "theorem": "OMA.solution",
+    "imports": "OMAStatements.S_oeis_a376459",
+    "errors": [],
+    "target": "type_of% @OMA.S_oeis_a376459.main",
+    "decl": "OMA.S_oeis_a376459.main",
+    "prerequisite": "statements/oeis-a376459.lean",
+    "verdict": "accepted",
+    "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+    "log": "OMASubmission_9.lean:1456:2: warning: Try this: \n  letI\u0335\n\nThe goal is a proposition, so `let` is preferred over `letI`.\nThe difference between `let` and `letI` is that `letI` inlines the value.\nBut this is not relevant for proofs because of proof irrelevance.\n\nNote: This linter can be disabled with `set_option linter.style.haveILetI false`\nOMASubmission_9.lean:1567:2: warning: Try this: \n  letI\u0335\n\nThe goal is a proposition, so `let` is preferred over `letI`.\nThe difference between `let` and `letI` is that `letI` inlines the value.\nBut this is not relevant for proofs because of proof irrelevance.\n\nNote: This linter can be disabled with `set_option linter.style.haveILetI false`\nOMASubmission_9.lean:1639:2: warning: Try this: \n  letI\u0335\n\nThe goal is a proposition, so `let` is preferred over `letI`.\nThe difference between `let` and `letI` is that `letI` inlines the value.\nBut this is not relevant for proofs because of proof irrelevance.\n\nNote: This linter can be disabled with `set_option linter.style.haveILetI false`\nOMASubmission_9.lean:1701:2: warning: Try this: \n  letI\u0335\n\nThe goal is a proposition, so `let` is preferred over `letI`.\nThe difference between `let` and `letI` is that `letI` inlines the value.\nBut this is not relevant for proofs because of proof irrelevance.\n\nNote: This linter can be disabled with `set_option linter.style.haveILetI false`\nOMASubmission_9.lean:1820:40: warning: This simp argument is unused:\n  ite_self\n\nHint: Omit it from the simp argument list.\n  [apply] simp only [show k + (n - k) = n by omega, if_true, Nat.choose_symm hk']\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nOMASubmission_9.lean:1825:25: warning: This simp argument is unused:\n  show k + i \u2260 n by omega\n\nHint: Omit it from the simp argument list.\n  [apply] simp [show n \u2260 k + i by omega]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nOMASubmission_9.lean:1885:31: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\n\nNote: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`\nOMASubmission_9.lean:1969:2: warning: Try this: \n  letI\u0335\n\nThe goal is a proposition, so `let` is preferred over `letI`.\nThe difference between `let` and `letI` is that `letI` inlines the value.\nBut this is not relevant for proofs because of proof irrelevance.\n\nNote: This linter can be disabled with `set_option linter.style.haveILetI false`\nOMASubmission_9.lean:2045:154: warning: This simp argument is unused:\n  Int.cast_natCast\n\nHint: Omit it from the simp argument list.\n  [apply] simp only [termS, Nat.succ_ne_zero, ite_false, weight, Nat.add_one_sub_one, Int.cast_mul, Int.cast_pow,\n    Int.cast_neg, Int.cast_ofNat, Int.cast_add, Int.cast_sub, unitInvSq, if_neg hk]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nOMASubmission_9.lean:2071:26: warning: This simp argument is unused:\n  one_mul\n\nHint: Omit it from the simp argument list.\n  [apply] simp only [F, G, pow_zero, Nat.choose_zero_right, Nat.cast_one, mul_one, one_pow,\n    zero_pow (by decide : 3 \u2260 0), zero_mul] at hh hu \u22a2\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "proof_sha256": "ac8cd27500a3d41a9d2757e771a24e7c14a29e1d15a980a9695ca3c989292dd6",
+  "fc_pin": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "checker_sha256": "62219ed98f0e0247641baf88bf21b746557592efcfc0602091be46540d04511d",
+  "memory_limit_bytes": 6442450944,
+  "swap_enabled": false,
+  "cpus": "12,13",
+  "peak_cgroup_bytes": 1352806400,
+  "container_image": "sha256:5a88bb2fe327cb4c2944d1b9c644aec4d32954ad08f49c24f3d17e8cd3145667",
+  "container_exit": 0,
+  "oom_killed": false
+}
